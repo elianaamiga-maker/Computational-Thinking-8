@@ -1,0 +1,8 @@
+print("Hello! This is a Chatbot conversation!")
+name = input("What's your name?")
+print(f"Hello {name}! Today is very interesting...")
+weather = input("How would you describe the weather?")
+print(f"I agree today is {weather}")
+plans = input("Anyway, what do you plan on doing today?")
+print(f"Nice! {plans} in {weather} weather!")
+print()
