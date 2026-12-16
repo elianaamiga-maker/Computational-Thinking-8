@@ -11,13 +11,15 @@ if answer1 == "Disneyland" or answer1 == "disneyland":
         else:
             print("Try again.")
     elif answer2 == "Go on rides" or answer2 == "go on rides" or answer2 == "rides":
-        answer3 = input("Do you want to go on space mountain, matterhorn, or the incredicoaster?")
+        answer3 = input("Do you want to go on space mountain, matterhorn, the little mermaid, or the incredicoaster?")
         if answer3 == "space mountain" or answer3 == "Space mountain":
             print("You had a blast!")
         elif answer3 == "matterhorn" or answer3 == "Matterhorn":
             print("The matterhorn was incredible!")
         elif answer3 == "the incredicoaster" or answer3 == "incredicoaster" or answer3 == "The Incredicoaster":
             print("It was too fast for you and you flew off and died :'(")
+        elif answer3 == "the little mermaid":
+            print("You had a magical time!")
         else:
             print("Try again.")
     else:
